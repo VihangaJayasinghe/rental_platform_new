@@ -1,4 +1,4 @@
-# PeerRent - P2P Rental Marketplace
+P2P Rental Marketplace
 
 Welcome to the PeerRent project! This is a full-stack application consisting of a Node.js/Express backend (with Prisma and PostgreSQL) and a Next.js App Router frontend (with Tailwind CSS v4 and Zustand).
 
