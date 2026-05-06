@@ -1,9 +1,5 @@
 # Dependencies
 node_modules/
-package-lock.json
-yarn.lock
-pnpm-lock.yaml
-
 # Build output
 dist/
 build/
@@ -35,3 +31,4 @@ coverage/
 # Temporary files
 .temp/
 .tmp/
+uploads/
