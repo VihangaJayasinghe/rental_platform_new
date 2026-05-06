@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  /* Primary Brand */
+  --color-primary-base: #910101;
+  --color-primary-hover: #B20A0A;
+  --color-primary-subtle: #FDECEE;
+  --color-primary-dark-subtle: #3A0808;
+
+  /* Light Mode Surfaces */
+  --color-bg-background: #F8F9FA;
+  --color-bg-surface: #FFFFFF;
+
+  /* Light Mode Text */
+  --color-text-primary: #111827;
+  --color-text-secondary: #6B7280;
+
+  /* Font */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ───── Hide Horizontal Scrollbar (Category Pills) ───── */
+.hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* ───── Smooth transitions for interactive elements ───── */
+a, button, input, select, textarea {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
